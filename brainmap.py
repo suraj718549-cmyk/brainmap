@@ -11,9 +11,9 @@ import pyfiglet
 
 console = Console()
 
-SHODAN_API_KEY = "yd20OBZY8HO2xj2l0ROHTl7iV5puc3td"
-VIRUSTOTAL_API_KEY = "75fe1cb890b35aa354e9e275c0701eaa8d11ab96ef823c7870ccae71b65ebbf4"
-ABUSEIPDB_API_KEY = "c321f3fe3a290d98223917be01285a70d4f784644ace0ba2fe5c489aa8e5a91d8e74ee03f55d8bf9"
+SHODAN_API_KEY = "YOUR_SHODAN_API_KEY"
+VIRUSTOTAL_API_KEY = "YOUR_VIRUSTOTAL_API_KEY"
+ABUSEIPDB_API_KEY = "YOUR_ABUSEIPDB_API_KEY"
 
 def banner():
     ascii_art = pyfiglet.figlet_format("BRAINMAP", font="slant")
